@@ -1,0 +1,2209 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digi Dental Clinic</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Inter,sans-serif;background:#f8fbff;color:#0f172a}
+    .container{max-width:1200px;margin:auto;padding:0 24px}
+
+    nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:rgba(255,255,255,.9);
+    backdrop-filter:blur(20px);
+    padding:18px 0;
+    z-index:999;
+    }
+
+    .nav{
+display:grid;
+grid-template-columns:1fr auto 1fr;
+align-items:center;
+}
+
+    .logo{
+display:flex;
+align-items:center;
+gap:14px;
+}
+
+.logo img{
+height:50px;
+width:auto;
+display:block;
+}
+
+.logo-text{
+font-size:28px;
+font-weight:800;
+color:#2563eb;
+line-height:1;
+}
+
+.logo img{
+height:50px;
+width:auto;
+display:block;
+}
+
+    .menu{
+    display:flex;
+    align-items:center;
+    gap:30px;
+    }
+
+    .menu{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:35px;
+}
+
+.navbar-btn{
+justify-self:end;
+color:white !important;
+font-weight:600;
+}
+
+    .menu a{
+    text-decoration:none;
+    color:#334155;
+    }
+
+    .btn{
+    background:#2563eb;
+    color:white;
+    padding:14px 26px;
+    border-radius:999px;
+    text-decoration:none;
+    }
+
+    section{padding:100px 0}
+
+    .hero{
+    padding:180px 0 120px;
+    background:
+    radial-gradient(circle at top right,#bfdbfe 0%,transparent 35%),
+    radial-gradient(circle at bottom left,#dbeafe 0%,transparent 40%),
+    linear-gradient(135deg,#f8fbff,#ffffff);
+    position:relative;
+    overflow:hidden;
+    }
+
+    .hero-wrap,.doctor{
+    display:grid;
+    grid-template-columns:1.1fr 1fr;
+    gap:80px;
+    align-items:center;
+    }
+
+    .hero h1{
+    font-size:80px;
+    line-height:1;
+    font-weight:800;
+    margin-bottom:25px;
+    max-width:650px;
+    }
+
+    .hero h1 span{
+    color:#2563eb;
+    }
+
+    .hero p{
+    font-size:18px;
+    line-height:1.8;
+    color:#64748b;
+    max-width:550px;
+    }
+
+    .hero-badge{
+    display:inline-flex;
+    align-items:center;
+    gap:10px;
+    padding:12px 20px;
+    border-radius:999px;
+    background:white;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    font-size:15px;
+    font-weight:600;
+    color:#2563eb;
+    margin-bottom:30px;
+    }
+
+    .hero-image{
+    position:relative;
+    }
+
+    .hero-image img{
+    border-radius:40px;
+    box-shadow:0 30px 80px rgba(0,0,0,.15);
+    }
+
+    .floating-card{
+    position:absolute;
+    background:white;
+    padding:18px 24px;
+    border-radius:24px;
+    box-shadow:0 20px 50px rgba(0,0,0,.1);
+    }
+
+    .card1{
+    top:40px;
+    left:-40px;
+    }
+
+    .card2{
+    bottom:40px;
+    right:-30px;
+    }
+
+    .floating-card h3{
+    font-size:28px;
+    color:#2563eb;
+    margin-bottom:5px;
+    }
+
+    .floating-card p{
+    font-size:14px;
+    color:#64748b;
+    }
+
+    .hero-buttons{
+    display:flex;
+    gap:15px;
+    margin-top:40px;
+    }
+
+    .btn-secondary{
+    border:1px solid #dbe2ea;
+    padding:14px 26px;
+    border-radius:999px;
+    text-decoration:none;
+    color:#0f172a;
+    background:white;
+    }
+
+    .hero-image img,.doctor img,.gallery img{
+    width:100%;
+    border-radius:30px;
+    object-fit:cover;
+    }
+
+    .grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    }
+
+    .card{
+    background:white;
+    padding:35px;
+    border-radius:28px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    transition:.3s;
+    }
+
+    .card:hover{
+    transform:translateY(-8px);
+    }
+
+    .gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    }
+
+    .cta{
+    background:linear-gradient(135deg,#1d4ed8,#2563eb);
+    padding:80px;
+    border-radius:40px;
+    color:white;
+    text-align:center;
+    }
+
+    footer{
+    background:#0f172a;
+    color:white;
+    padding:60px;
+    text-align:center;
+    }
+
+    @media(max-width:768px){
+    .hero-wrap,.doctor,.gallery{
+    grid-template-columns:1fr;
+    }
+    .menu{
+    display:none;
+    }
+    .hero h1{
+    font-size:48px;
+    }
+    .hero-buttons{
+    flex-direction:column;
+    }
+    }
+
+   .stats{
+padding:80px 0;
+background:#fff;
+}
+
+.stats-title{
+text-align:center;
+max-width:850px;
+margin:auto;
+margin-bottom:70px;
+}
+
+.stats-title h2{
+font-size:48px;
+line-height:1.2;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+}
+
+.stat-item{
+text-align:center;
+position:relative;
+}
+
+.stat-item:not(:last-child)::after{
+content:"";
+position:absolute;
+right:0;
+top:50%;
+transform:translateY(-50%);
+width:1px;
+height:70px;
+background:#e2e8f0;
+}
+
+.stat-item h3{
+font-size:56px;
+font-weight:800;
+color:#2563eb;
+margin-bottom:12px;
+}
+
+.stat-item p{
+font-size:16px;
+color:#64748b;
+}
+
+@media(max-width:768px){
+
+.stats-grid{
+grid-template-columns:repeat(2,1fr);
+gap:50px 20px;
+}
+
+.stats-title h2{
+font-size:42px;
+}
+
+.stat-item h3{
+font-size:42px;
+}
+
+}
+
+    .services-grid{
+        display:grid;
+        grid-template-columns:repeat(6, 1fr);
+        gap:20px;
+    }
+
+    .service-box{
+        background:#fff;
+        border:1px solid #e5e7eb;
+        border-radius:18px;
+        padding:24px 15px;
+        text-align:center;
+        transition:.3s;
+    }
+
+    .service-box:hover{
+        transform:translateY(-4px);
+        box-shadow:0 10px 30px rgba(0,0,0,.08);
+    }
+
+    .service-box .icon{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        margin-bottom:14px;
+    }
+
+    .service-box .icon img{
+        width:42px;
+        height:42px;
+        object-fit:contain;
+    }
+
+    .service-box h3{
+        font-size:17px;
+        font-weight:600;
+        color:#334155;
+    }
+
+    .service-cta{
+        background:linear-gradient(135deg,#1d4ed8,#2563eb);
+        border-radius:40px;
+        padding:90px 70px;
+        text-align:center;
+        color:white;
+    }
+
+    .service-cta h2{
+        font-size:56px;
+        margin:25px 0;
+    }
+
+    .service-cta p{
+        max-width:700px;
+        margin:auto;
+        line-height:1.9;
+        color:rgba(255,255,255,.8);
+        margin-bottom:40px;
+    }
+
+    .service-cta .btn{
+        background:white;
+        color:#2563eb;
+    }
+
+    .service-cta h2{
+        font-size:42px;
+        margin:20px 0;
+    }
+
+    .service-cta p{
+        max-width:700px;
+        margin:auto;
+        color:rgba(255,255,255,.9);
+        line-height:1.9;
+        font-size:18px;
+        margin-bottom:40px;
+    }
+
+    .process{
+padding:120px 0;
+background:#fff;
+}
+
+.process-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+margin-top:70px;
+}
+
+.process-card{
+background:white;
+border:1px solid #e5e7eb;
+border-radius:30px;
+padding:40px 30px;
+position:relative;
+transition:.3s;
+}
+
+.process-card:hover{
+transform:translateY(-5px);
+box-shadow:0 20px 50px rgba(0,0,0,.08);
+}
+
+.process-number{
+width:60px;
+height:60px;
+background:#eff6ff;
+color:#2563eb;
+font-size:28px;
+font-weight:800;
+border-radius:20px;
+display:flex;
+justify-content:center;
+align-items:center;
+margin-bottom:25px;
+}
+
+.process-card h3{
+font-size:22px;
+margin-bottom:15px;
+}
+
+.process-card p{
+color:#64748b;
+line-height:1.8;
+}
+
+@media(max-width:768px){
+
+.process-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+    .about{
+    padding:120px 0;
+    }
+
+    .about-wrap{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:80px;
+    align-items:center;
+    }
+
+    .about-image img{
+    width:100%;
+    border-radius:50px;
+    box-shadow:0 30px 70px rgba(0,0,0,.1);
+    }
+
+    .about-content span{
+    color:#2563eb;
+    font-weight:700;
+    letter-spacing:1px;
+    }
+
+    .about-content h2{
+    font-size:58px;
+    line-height:1.1;
+    margin:20px 0;
+    }
+
+    .about-content h2 span{
+    color:#2563eb;
+    }
+
+    .about-content p{
+    color:#64748b;
+    line-height:1.8;
+    margin-bottom:35px;
+    }
+
+    .about-list{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:40px;
+    }
+
+    .about-list div{
+    font-size:18px;
+    }
+
+    @media(max-width:768px){
+
+    .about-wrap{
+    grid-template-columns:1fr;
+    }
+
+    .about-content h2{
+    font-size:42px;
+    }
+
+    .about-list{
+    grid-template-columns:1fr;
+    }
+
+    }
+
+
+    .transformations{
+padding:120px 0;
+background:#fff;
+}
+
+.transform-top{
+display:flex;
+justify-content:space-between;
+align-items:end;
+margin-bottom:60px;
+}
+
+.transform-slider{
+display:flex;
+gap:30px;
+overflow-x:auto;
+scroll-behavior:smooth;
+scrollbar-width:none;
+}
+
+.transform-slider::-webkit-scrollbar{
+display:none;
+}
+
+.transform-card{
+min-width:700px;
+background:white;
+border:1px solid #e5e7eb;
+border-radius:40px;
+overflow:hidden;
+}
+
+.transform-images{
+display:grid;
+grid-template-columns:1fr 1fr;
+}
+
+.transform-image{
+position:relative;
+height:380px;
+}
+
+.transform-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.transform-label{
+position:absolute;
+top:20px;
+left:20px;
+background:white;
+padding:10px 20px;
+border-radius:999px;
+font-size:14px;
+font-weight:600;
+}
+
+.transform-info{
+padding:35px;
+}
+
+.transform-info h3{
+font-size:32px;
+margin-bottom:15px;
+}
+
+.transform-info p{
+color:#64748b;
+line-height:1.8;
+}
+
+.transform-buttons{
+display:flex;
+gap:12px;
+}
+
+.transform-buttons button{
+width:45px;
+height:45px;
+border:none;
+border-radius:50%;
+background:white;
+border:1px solid #e5e7eb;
+cursor:pointer;
+font-size:18px;
+}
+
+    .partners{
+    padding:120px 0;
+    background:#fff;
+    }
+
+    .section-title{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+    margin-bottom:60px;
+    }
+
+    .section-title span{
+    color:#2563eb;
+    font-weight:700;
+    letter-spacing:1px;
+    }
+
+    .section-title h2{
+    font-size:52px;
+    margin:20px 0;
+    line-height:1.2;
+    }
+
+    .section-title p{
+    color:#64748b;
+    line-height:1.8;
+    }
+
+    .partner-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:50px;
+    }
+
+    .partner-card{
+    background:white;
+    border:1px solid #edf2f7;
+    border-radius:30px;
+    height:120px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+    transition:.3s;
+    }
+
+    .partner-card img{
+    max-width:150px;
+    max-height:75px;
+    object-fit:contain;
+    }
+
+    .why{
+    padding:100px 0;
+    background:#fff;
+    }
+
+    .why-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+    margin-top:50px;
+    }
+
+    .why-item{
+    display:flex;
+    gap:18px;
+    padding:25px;
+    background:#fff;
+    border:1px solid #e5e7eb;
+    border-radius:24px;
+    transition:.3s;
+    }
+
+
+    .why-check{
+    width:50px;
+    height:50px;
+    background:#eff6ff;
+    color:#2563eb;
+    font-size:24px;
+    font-weight:700;
+    border-radius:16px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+    }
+
+    .why-item h3{
+    font-size:20px;
+    margin-bottom:8px;
+    }
+
+    .why-item p{
+    color:#64748b;
+    line-height:1.7;
+    }
+
+
+    .service-cta h2{
+        color:white;
+        font-size:56px;
+        margin:25px 0;
+    }
+
+    .service-cta .hero-badge{
+        background:rgba(255,255,255,.15);
+        color:white;
+        box-shadow:none;
+    }
+
+    .specialists{
+    padding:120px 0;
+    background:#fff;
+    }
+
+    .slider-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    margin-bottom:40px;
+    }
+
+    .slider-buttons{
+    display:flex;
+    gap:15px;
+    }
+
+    .slider-buttons{
+gap:10px;
+}
+
+.slider-buttons button{
+width:42px;
+height:42px;
+border:none;
+background:white;
+color:#2563eb;
+font-size:18px;
+border-radius:50%;
+cursor:pointer;
+border:1px solid #e5e7eb;
+box-shadow:0 8px 20px rgba(0,0,0,.05);
+transition:.3s;
+}
+
+.slider-buttons button:hover{
+background:#2563eb;
+color:white;
+transform:translateY(-2px);
+}
+
+    .slider-buttons button:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+    }
+
+    .specialists-slider{
+    display:flex;
+    gap:30px;
+    overflow-x:auto;
+    scroll-behavior:smooth;
+    padding:10px 0;
+    scrollbar-width:none;
+    }
+
+    .specialists-slider::-webkit-scrollbar{
+    display:none;
+    }
+
+    .doctor-card{
+    min-width:360px;
+    background:white;
+    border:1px solid #e5e7eb;
+    border-radius:30px;
+    overflow:hidden;
+    transition:.3s;
+    }
+
+
+    .doctor-image{
+    height:320px;
+    overflow:hidden;
+    }
+
+    .doctor-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
+    }
+
+    .doctor-card h3{
+    font-size:22px;
+    padding:25px 25px 10px;
+    }
+
+    .doctor-card p{
+    padding:0 25px 25px;
+    color:#64748b;
+    }
+
+    @media(max-width:768px){
+
+    .doctor-grid{
+    grid-template-columns:1fr;
+    }
+
+    }
+
+    .testimonials{
+padding:120px 0;
+background:#fff;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:60px;
+}
+
+.testimonial-card{
+background:white;
+border:1px solid #e5e7eb;
+border-radius:30px;
+padding:35px;
+transition:.3s;
+}
+
+
+.testimonial-stars{
+font-size:20px;
+margin-bottom:20px;
+}
+
+.testimonial-card p{
+color:#64748b;
+line-height:1.9;
+margin-bottom:30px;
+}
+
+.patient{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.patient img{
+width:60px;
+height:60px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.patient h4{
+font-size:18px;
+margin-bottom:5px;
+}
+
+.patient span{
+color:#94a3b8;
+font-size:14px;
+}
+
+@media(max-width:768px){
+
+.testimonial-grid{
+grid-template-columns:1fr;
+}
+
+}
+
+.specialists-title{
+max-width:700px;
+}
+
+.specialists-title h2{
+font-size:52px;
+line-height:1.15;
+margin:20px 0;
+}
+
+.specialists-title p{
+color:#64748b;
+line-height:1.8;
+max-width:650px;
+}
+
+
+    .footer{
+background:#0f172a;
+padding:100px 0 40px;
+color:white;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:2fr 1fr 1fr 1fr;
+gap:60px;
+padding-bottom:50px;
+border-bottom:1px solid rgba(255,255,255,.1);
+}
+
+.footer p{
+color:#94a3b8;
+line-height:1.8;
+}
+
+.footer h3{
+margin-bottom:25px;
+font-size:18px;
+}
+
+.footer a{
+display:block;
+text-decoration:none;
+color:#94a3b8;
+margin-bottom:15px;
+transition:.3s;
+}
+
+.footer a:hover{
+color:white;
+}
+
+.footer-bottom{
+padding-top:35px;
+text-align:center;
+}
+
+.footer-bottom p{
+color:#64748b;
+}
+
+@media(max-width:768px){
+
+.footer-grid{
+grid-template-columns:1fr;
+gap:40px;
+}
+
+}
+
+.footer-logo{
+display:flex;
+align-items:center;
+gap:14px;
+margin-bottom:25px;
+margin-left:-6px;
+}
+
+.footer-logo img{
+height:50px;
+width:auto;
+display:block;
+}
+
+.footer-logo-text{
+font-size:28px;
+font-weight:800;
+color:white;
+line-height:1;
+}
+
+.footer-grid > div:first-child{
+text-align:left;
+}
+
+.footer-grid > div:first-child p{
+max-width:340px;
+margin:0;
+}
+
+.footer-grid > div{
+text-align:left;
+}
+
+.faq{
+padding:120px 0;
+background:#fff;
+}
+
+.faq-wrap{
+max-width:850px;
+margin:auto;
+}
+
+.faq-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.faq-title span{
+color:#2563eb;
+font-weight:700;
+letter-spacing:1px;
+}
+
+.faq-title h2{
+font-size:52px;
+margin:18px 0;
+line-height:1.2;
+}
+
+.faq-title p{
+max-width:650px;
+margin:auto;
+color:#64748b;
+line-height:1.8;
+}
+
+.faq-list{
+display:flex;
+flex-direction:column;
+gap:18px;
+}
+
+.faq-item{
+background:#fff;
+border:1px solid #e5e7eb;
+border-radius:24px;
+padding:0 30px;
+transition:.3s;
+}
+
+.faq-item:hover{
+box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.faq-item details{
+padding:28px 0;
+}
+
+.faq-item summary{
+list-style:none;
+cursor:pointer;
+font-size:20px;
+font-weight:600;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.faq-item summary::-webkit-details-marker{
+display:none;
+}
+
+.faq-item summary::after{
+content:"+";
+font-size:30px;
+font-weight:700;
+color:#2563eb;
+}
+
+.faq-item details[open] summary::after{
+content:"−";
+}
+
+.faq-item p{
+margin-top:18px;
+line-height:1.9;
+color:#64748b;
+}
+
+.faq-bottom{
+text-align:center;
+margin-top:50px;
+}
+
+.faq-bottom p{
+margin-bottom:20px;
+color:#64748b;
+font-size:18px;
+}
+
+.whatsapp-float{
+position:fixed;
+right:30px;
+bottom:30px;
+background:#25D366;
+padding:15px 22px;
+border-radius:999px;
+display:flex;
+align-items:center;
+gap:12px;
+text-decoration:none;
+color:white;
+font-weight:600;
+box-shadow:0 15px 40px rgba(0,0,0,.2);
+z-index:9999;
+}
+
+.whatsapp-float img{
+width:30px;
+}
+
+    
+/* ================= TABLET ================= */
+@media (max-width:1024px){
+.container{padding:0 20px;}
+.hero h1{font-size:60px;}
+.services-grid{grid-template-columns:repeat(3,1fr);}
+.partner-grid{grid-template-columns:repeat(2,1fr);}
+.stats-grid{grid-template-columns:repeat(2,1fr);gap:40px;}
+.why-grid{grid-template-columns:1fr;}
+.about-wrap{grid-template-columns:1fr;}
+.footer-grid{grid-template-columns:1fr 1fr;}
+.process-grid{grid-template-columns:repeat(2,1fr);}
+.transform-card{min-width:100%;}
+}
+@media (max-width:768px){
+section{padding:80px 0;}
+.container{padding:0 16px;}
+.nav{grid-template-columns:1fr;gap:20px;}
+.menu{display:none;}
+.navbar-btn{justify-self:start;}
+.logo-text{font-size:22px;}
+.hero{padding:150px 0 80px;}
+.hero-wrap{grid-template-columns:1fr;gap:50px;}
+.hero h1{font-size:42px;line-height:1.1;}
+.hero-buttons{flex-direction:column;}
+.hero-buttons a{width:100%;text-align:center;}
+.floating-card{display:none;}
+.services-grid{grid-template-columns:repeat(2,1fr);}
+.process-grid,.stats-grid,.partner-grid,.why-grid,.testimonial-grid,.footer-grid{grid-template-columns:1fr;}
+.transform-top,.slider-top{flex-direction:column;gap:25px;align-items:flex-start;}
+.transform-images{grid-template-columns:1fr;}
+.transform-image{height:250px;}
+.doctor-card{min-width:280px;}
+.service-cta{padding:50px 25px;}
+.whatsapp-float span{display:none;}
+}
+
+
+.menu-toggle{
+display:none;
+background:none;
+border:none;
+font-size:30px;
+cursor:pointer;
+color:#2563eb;
+}
+
+@media(max-width:768px){
+.nav{
+grid-template-columns:1fr auto;
+}
+.menu-toggle{
+display:block;
+}
+.menu{
+display:none;
+flex-direction:column;
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+background:white;
+padding:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+.menu.active{
+display:flex;
+}
+.navbar-btn{
+display:none;
+}
+}
+</style>
+    </head>
+    <body>
+
+    <nav>
+    <div class="container nav">
+
+    <div class="logo">
+
+    <img src="https://i.ibb.co.com/CKQ9HGZ0/Frame-25-2.png" alt="Digi Dental">
+
+    <div class="logo-text">
+        Digi Dental
+    </div>
+
+</div>
+<button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Doctors</a>
+        <a href="#">Gallery</a>
+        <a href="#">FAQ</a>
+    </div>
+
+    <a href="#" class="btn navbar-btn">
+        Book Now
+    </a>
+
+</div>
+    </nav>
+
+    <section class="hero">
+    <div class="container hero-wrap">
+
+    <div>
+
+    <div class="hero-badge">
+    ⭐ Trusted by 5,000+ Happy Patients
+    </div>
+
+    <h1>
+    Get The <span>Perfect Smile</span><br>
+    You Deserve
+    </h1>
+
+    <p>
+    Professional dental implants, veneers, braces, whitening, and smile makeover treatments with experienced specialists and advanced technology.
+    </p>
+
+    <div class="hero-buttons">
+    <a href="#" class="btn">
+    Book Consultation
+    </a>
+
+    <a href="#" class="btn-secondary">
+    View Services
+    </a>
+    </div>
+
+    </div>
+
+
+    <div class="hero-image">
+
+    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1400">
+
+    <div class="floating-card card1">
+    <h3>15+</h3>
+    <p>Years Experience</p>
+    </div>
+
+    <div class="floating-card card2">
+    <h3>5000+</h3>
+    <p>Happy Patients</p>
+    </div>
+
+    </div>
+
+    </div>
+    </section>
+
+    <section class="stats">
+
+<div class="container">
+
+<div class="stats-title">
+
+<h2>
+Trusted Dental Clinic Committed To<br>
+Keeping Your <span>Smile Healthy</span>
+</h2>
+
+</div>
+
+<div class="stats-grid">
+
+<div class="stat-item">
+<h3>18+</h3>
+<p>Years Experience</p>
+</div>
+
+<div class="stat-item">
+<h3>100K+</h3>
+<p>Patients Every Year</p>
+</div>
+
+<div class="stat-item">
+<h3>22+</h3>
+<p>Dental Clinics</p>
+</div>
+
+<div class="stat-item">
+<h3>300+</h3>
+<p>Dental Specialists</p>
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+    <section>
+    <div class="container">
+
+    <div style="text-align:center;margin-bottom:60px">
+        <span style="color:#2563eb;font-weight:600">OUR SERVICES</span>
+        <h2 style="font-size:52px;margin-top:15px">
+            Complete Dental Care Solutions
+        </h2>
+        <p style="max-width:700px;margin:auto;color:#64748b;line-height:1.8;margin-top:20px">
+            Comprehensive treatments designed to help you achieve a healthy,
+            beautiful, and confident smile.
+        </p>
+    </div>
+
+    <div class="services-grid">
+
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/HDP0LDQP/Frame-14.png" alt="">
+        </div>
+        <h3>Braces</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/PGfK7Cfw/Frame-15.png" alt="">
+        </div>
+        <h3>Implant</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/5X8sH2xL/Frame-13.png" alt="">
+        </div>
+        <h3>Crown Gigi</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/YFzmnDT5/Frame-11.png" alt="">
+        </div>
+        <h3>Veneers Gigi</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/qYpTsm9K/Frame-16.png" alt="">
+        </div>
+        <h3>Dental Nerve Treatment</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/ymydFH2r/Frame-17.png" alt="">
+        </div>
+        <h3>Dentures</h3>
+    </div>
+
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/FLsvqSB1/Frame-18.png" alt="">
+        </div>
+        <h3>Scaling</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/9mT5S22v/Frame-12.png" alt="">
+        </div>
+        <h3>Tooth Filling</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/MkMKCShg/Frame-19.png" alt="">
+        </div>
+        <h3>Extraction</h3>
+    </div>
+
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/QFyJ6qRk/Frame-20.png" alt="">
+        </div>
+        <h3>Teeth Whitening</h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/CsK1vFBv/Frame-21.png" alt="">
+        </div>
+        <h3>Kids Dental
+    </h3>
+    </div>
+
+        <div class="service-box">
+        <div class="icon">
+            <img src="https://i.ibb.co.com/d4sq8FJy/Frame-22.png" alt="">
+        </div>
+        <h3>X-Ray</h3>
+
+        
+    </div>
+    </div> <!-- services-grid selesai -->
+
+
+    </div>
+    </section>
+    </div>
+
+    </div>
+
+    </div>
+    </section>
+
+    
+
+    <section class="process">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>HOW IT WORKS</span>
+
+<h2>
+Simple Steps To Get<br>
+Your Perfect Smile
+</h2>
+
+<p>
+Our treatment process is designed to be comfortable, transparent, and easy to understand for every patient.
+</p>
+
+</div>
+
+<div class="process-grid">
+
+<div class="process-card">
+
+<div class="process-number">
+01
+</div>
+
+<h3>Book Consultation</h3>
+
+<p>
+Contact us through WhatsApp and schedule your preferred appointment time.
+</p>
+
+</div>
+
+
+<div class="process-card">
+
+<div class="process-number">
+02
+</div>
+
+<h3>Meet Our Specialist</h3>
+
+<p>
+Receive a complete examination and discuss your dental concerns with our experts.
+</p>
+
+</div>
+
+
+<div class="process-card">
+
+<div class="process-number">
+03
+</div>
+
+<h3>Personalized Treatment</h3>
+
+<p>
+We create a treatment plan tailored to your needs, comfort, and budget.
+</p>
+
+</div>
+
+
+<div class="process-card">
+
+<div class="process-number">
+04
+</div>
+
+<h3>Smile With Confidence</h3>
+
+<p>
+Enjoy a healthier and more confident smile with long-lasting results.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+    <section class="about">
+    <div class="container about-wrap">
+
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1200">
+    </div>
+
+    <div class="about-content">
+
+    <span>ABOUT DIGI DENTAL</span>
+
+    <h2>
+    Show Your <span>Healthy Smile</span>
+    With Confidence
+    </h2>
+
+    <p>
+    At Digi Dental, we provide modern dental care with experienced specialists and advanced technology to ensure every visit is comfortable and stress-free.
+    </p>
+
+    <div class="about-list">
+
+    <div>✔ Orthodontic Specialist</div>
+    <div>✔ Implant Specialist</div>
+
+    <div>✔ Cosmetic Dentistry</div>
+    <div>✔ Root Canal Treatment</div>
+
+    <div>✔ Pediatric Dentistry</div>
+    <div>✔ Periodontics Specialist</div>
+
+    </div>
+
+    <a href="#" class="btn">
+    Free Consultation
+    </a>
+
+    </div>
+
+    </div>
+    </section>
+
+
+    <section class="specialists">
+
+<div class="container">
+
+<div class="slider-top">
+
+<div class="specialists-title">
+
+<div class="hero-badge">
+OUR SPECIALISTS
+</div>
+
+<h2>
+Meet The Experts Behind<br>
+Your Healthy Smile
+</h2>
+
+<p>
+Our team of experienced dental specialists is dedicated to providing personalized and comprehensive dental care for every patient.
+</p>
+
+</div>
+
+<div class="slider-buttons">
+
+<button onclick="slideLeft()">
+←
+</button>
+
+<button onclick="slideRight()">
+→
+</button>
+
+</div>
+
+</div>
+
+<div class="specialists-slider" id="doctorSlider">
+
+    <div class="doctor-card">
+
+    <div class="doctor-image">
+        <img src="https://i.ibb.co.com/tpMCtVfT/94f88f5b-675e-4026-8ce0-369bc9c654b9.png">
+    </div>
+
+    <h3>Drg. Angga Kusuma, Sp.KGA</h3>
+    <p>Pediatric Dentistry Specialist</p>
+
+    </div>
+
+    <div class="doctor-card">
+
+    <div class="doctor-image">
+        <img src="https://i.ibb.co.com/mdhfRxR/feab85ec-21d9-408c-844e-17da57c4c250.png">
+    </div>
+
+    <h3>Drg. Amanda Wijaya, (R)KG</h3>
+    <p>Dental Conservation Specialist</p>
+
+    </div>
+
+    <div class="doctor-card">
+
+    <div class="doctor-image">
+        <img src="https://i.ibb.co.com/MkFXsfZJ/11adc515-0361-4c47-9f9d-cd42e6d0f3ce.png">
+    </div>
+
+    <h3>Drg. Andika Pratama, Sp.BM</h3>
+    <p>Oral Surgery Specialist</p>
+
+    </div>
+
+    <div class="doctor-card">
+
+    <div class="doctor-image">
+        <img src="https://i.ibb.co.com/RkqyPtcd/3b5b3d2a-e5a3-400a-a72a-6dc67963b674.png">
+    </div>
+
+    <h3>Drg. Michelle Wijaya, Sp.Ort</h3>
+    <p>Orthodontic Specialist</p>
+
+    </div>
+
+    <div class="doctor-card">
+
+    <div class="doctor-image">
+        <img src="https://i.ibb.co.com/jks2pWvs/9c173357-3cfd-45f6-ad79-ebbc1a2a306c.png">
+    </div>
+
+    <h3>Drg. Catherine Angelica, Sp.Perio</h3>
+    <p>⁠Periodontist Specialist</p>
+
+    </div>
+
+    <div class="doctor-card">
+
+    <div class="doctor-image">
+        <img src="https://i.ibb.co.com/nN2m0593/68456fa3-5f24-4c51-880f-2f9ed8fdc117.png">
+    </div>
+
+    <h3>Drg. Daniel Wijaya, Sp.Pros</h3>
+    <p>Prosthodontics Specialist</p>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    </section>
+
+    <section class="transformations">
+
+<div class="container">
+
+<div class="transform-top">
+
+<div class="specialists-title">
+
+<div class="hero-badge">
+SMILE TRANSFORMATION
+</div>
+
+<h2>
+Before & After<br>
+Smile Transformation
+</h2>
+
+<p>
+See how our treatments help patients regain confidence with healthier and brighter smiles.
+</p>
+
+</div>
+
+<div class="transform-buttons">
+
+<button onclick="transformLeft()">
+←
+</button>
+
+<button onclick="transformRight()">
+→
+</button>
+
+</div>
+
+</div>
+
+
+<div class="transform-slider" id="transformSlider">
+
+<div class="transform-card">
+
+<div class="transform-images">
+
+<div class="transform-image">
+<div class="transform-label">
+Before
+</div>
+
+<img src="https://i.ibb.co.com/1Y7Lkr3k/f1d0b9a0-5fa2-48cd-8057-8c30f6616586.png">
+</div>
+
+<div class="transform-image">
+<div class="transform-label">
+After
+</div>
+
+<img src="https://i.ibb.co.com/NnKw2DPL/9d26228f-b3c1-4bd3-be87-58ce96d035ad.png">
+</div>
+
+</div>
+
+<div class="transform-info">
+
+<h3>Smile Makeover</h3>
+
+<p>
+Porcelain veneers and whitening treatment for a brighter and more natural smile.
+
+</p>
+
+</div>
+
+</div>
+
+
+
+<div class="transform-card">
+
+<div class="transform-images">
+
+<div class="transform-image">
+<div class="transform-label">
+Before
+</div>
+
+<img src="https://i.ibb.co.com/SDWcrgyG/927924f7-0c2f-4081-802e-ae4df2723755.png">
+</div>
+
+<div class="transform-image">
+<div class="transform-label">
+After
+</div>
+
+<img src="https://i.ibb.co.com/TMcYBnpF/2633870e-f3b9-4c0d-a7cc-b279f1ac0fd1.png">
+</div>
+
+</div>
+
+<div class="transform-info">
+
+<h3>Dental Implant</h3>
+
+<p>
+Advanced implant procedures for restoring missing teeth and natural smiles.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+    <section class="partners">
+    <div class="container">
+
+    <div class="section-title">
+        <span>TRUSTED PARTNERS</span>
+
+        <h2>
+            Working With Leading Insurance
+            & Corporate Partners
+        </h2>
+
+        <p>
+            We collaborate with various insurance providers and companies to provide
+            convenient and accessible dental care services.
+        </p>
+    </div>
+
+    <div class="partner-grid">
+
+    <div class="partner-card">
+        <img src="https://i.ibb.co.com/rG5Syk4d/Prudential-Logo.png">
+    </div>
+
+    <div class="partner-card">
+        <img src="https://i.ibb.co.com/Vc5zpSH2/12033735-pt-asuransi-allianz-life-indonesia.png">
+    </div>
+
+    <div class="partner-card">
+        <img src="https://i.ibb.co.com/QvpJBVMf/Axa-Logo.png">
+    </div>
+
+    <div class="partner-card">
+        <img src="https://i.ibb.co.com/5Wyzf516/Mandiri-inhealth.webp">
+    </div>
+
+    <div class="partner-card">
+        <img src="https://i.ibb.co.com/7Np29p2X/c71b62a295c188d1eb659ec3e25247d132b624fe.png">
+    </div>
+
+    <div class="partner-card">
+        <img src="https://i.ibb.co.com/9Hp0tzx9/BPJS-Kesehatan-logo-svg.png">
+    </div>
+
+    </div>
+
+    </div>
+    </section>
+
+    <section class="why">
+    <div class="container">
+
+    <div class="section-title">
+    <span>WHY CHOOSE US</span>
+    <h2>Why Patients Trust Digi Dental</h2>
+    </div>
+
+    <div class="why-grid">
+
+    <div class="why-item">
+    <div class="why-check">✓</div>
+    <div>
+    <h3>Advanced Technology</h3>
+    <p>Modern equipment for precise treatment.</p>
+    </div>
+    </div>
+
+    <div class="why-item">
+    <div class="why-check">✓</div>
+    <div>
+    <h3>Experienced Specialists</h3>
+    <p>Certified and trusted dentists.</p>
+    </div>
+    </div>
+
+    <div class="why-item">
+    <div class="why-check">✓</div>
+    <div>
+    <h3>Comfortable Treatment</h3>
+    <p>Pain-free procedures and premium facilities.</p>
+    </div>
+    </div>
+
+    <div class="why-item">
+    <div class="why-check">✓</div>
+    <div>
+    <h3>Easy Appointment</h3>
+    <p>Flexible schedules and fast booking.</p>
+    </div>
+    </div>
+
+    </div>
+
+    </div>
+    </section>
+
+    <section>
+    <div class="container">
+
+    <div class="service-cta">
+
+    <div class="hero-badge">
+    ✨ Personalized Dental Care
+    </div>
+
+    <h2>
+    Ready To Transform Your Smile?
+    </h2>
+
+    <p>
+    Schedule a consultation with our experienced dentists and receive a personalized treatment plan tailored to your smile goals.
+    </p>
+
+    <a href="#" class="btn">
+    Book Free Consultation →
+    </a>
+
+    </div>
+
+    </div>
+    </section>
+
+<section class="faq">
+
+<div class="container">
+
+<div class="faq-wrap">
+
+<div class="faq-title">
+
+<span>FAQ</span>
+
+<h2>
+Frequently Asked Questions
+</h2>
+
+<p>
+Everything you need to know before starting your treatment journey.
+</p>
+
+</div>
+
+<div class="faq-list">
+
+<div class="faq-item">
+<details>
+<summary>Is dental treatment painful?</summary>
+<p>
+Modern equipment and anesthesia techniques help ensure treatments are comfortable and virtually pain-free.
+</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>Can I consult before deciding on a treatment?</summary>
+<p>
+Absolutely. Our specialists will explain your condition and recommend the most suitable treatment plan before any procedure.
+</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>Do you accept insurance?</summary>
+<p>
+Yes. Digi Dental collaborates with various insurance providers and corporate partners.
+</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>How long does teeth whitening last?</summary>
+<p>
+The results typically last between one to three years depending on oral hygiene and lifestyle habits.
+</p>
+</details>
+</div>
+
+<div class="faq-item">
+<details>
+<summary>How do I start my treatment?</summary>
+<p>
+Simply contact us through WhatsApp to schedule your consultation.
+</p>
+</details>
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+    <section class="testimonials">
+
+<div class="container">
+
+<div class="section-title">
+
+<span>PATIENT TESTIMONIALS</span>
+
+<h2>
+Loved By Thousands Of Happy Patients
+</h2>
+
+<p>
+Real experiences from patients who trust Digi Dental for their smile transformation.
+</p>
+
+</div>
+
+<div class="testimonial-grid">
+
+<div class="testimonial-card">
+
+<div class="testimonial-stars">
+⭐⭐⭐⭐⭐
+</div>
+
+<p>
+"Professional and friendly staff. The treatment was painless and the results exceeded my expectations. Highly recommended!"
+</p>
+
+<div class="patient">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+<div>
+<h4>Sarah Wijaya</h4>
+<span>Dental Implant Patient</span>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="testimonial-card">
+
+<div class="testimonial-stars">
+⭐⭐⭐⭐⭐
+</div>
+
+<p>
+"Modern clinic with experienced doctors. Booking was easy and the whole process was very comfortable."
+</p>
+
+<div class="patient">
+
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+<div>
+<h4>Michael Tan</h4>
+<span>Orthodontic Patient</span>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="testimonial-card">
+
+<div class="testimonial-stars">
+⭐⭐⭐⭐⭐
+</div>
+
+<p>
+"The best dental experience I've had. The doctors explained everything clearly and made me feel relaxed."
+</p>
+
+<div class="patient">
+
+<img src="https://randomuser.me/api/portraits/women/68.jpg">
+
+<div>
+<h4>Jessica Lim</h4>
+<span>Teeth Whitening Patient</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+    <footer class="footer">
+
+<div class="container">
+
+<div class="footer-grid">
+
+<div>
+
+<div class="footer-logo">
+
+    <img src="https://i.ibb.co.com/9mRXdpSX/Frame-25-3.png" alt="Digi Dental">
+
+    <div class="footer-logo-text">
+        Digi Dental
+    </div>
+
+</div>
+
+<p>
+Providing trusted and comprehensive dental care with experienced specialists and modern technology.
+</p>
+
+</div>
+
+
+<div>
+
+<h3>Quick Links</h3>
+
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Doctors</a>
+<a href="#">Testimonials</a>
+
+</div>
+
+
+<div>
+
+<h3>Services</h3>
+
+<a href="#">Dental Implant</a>
+<a href="#">Braces</a>
+<a href="#">Teeth Whitening</a>
+<a href="#">Root Canal</a>
+
+</div>
+
+
+<div>
+
+<h3>Contact</h3>
+
+<p>📍 Jakarta, Indonesia</p>
+<p>📞 +62 812-3456-7890</p>
+<p>✉ hello@digidental.com</p>
+
+</div>
+
+</div>
+
+<div class="footer-bottom">
+
+<p>
+© 2026 Digi Dental Clinic. All Rights Reserved.
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+<a
+href="https://wa.me/62858123456789"
+target="_blank"
+class="whatsapp-float"
+>
+
+<img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
+
+<span>
+Chat Us
+</span>
+
+</a>
+
+    <script>
+
+const slider = document.getElementById('doctorSlider');
+
+function slideRight(){
+slider.scrollBy({
+left:390,
+behavior:'smooth'
+});
+}
+
+function slideLeft(){
+slider.scrollBy({
+left:-390,
+behavior:'smooth'
+});
+}
+
+
+
+const transformSlider = document.getElementById('transformSlider');
+
+function transformRight(){
+transformSlider.scrollBy({
+left:730,
+behavior:'smooth'
+});
+}
+
+function transformLeft(){
+transformSlider.scrollBy({
+left:-730,
+behavior:'smooth'
+});
+}
+
+function toggleMenu(){document.querySelector('.menu').classList.toggle('active');}
+</script>
+
+    </body>
+    </html>
